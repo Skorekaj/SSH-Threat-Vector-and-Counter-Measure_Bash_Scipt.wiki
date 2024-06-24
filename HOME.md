@@ -103,3 +103,4 @@ $ journalctl -f -n 1 | grep --line-buffer "Failed password for" | while read lin
 This command monitors the journactl file for failed password entries. If it finds one it send the line to the bash script. The bash script checks the line for the two possible outcomes that could be returned and extract the IP address and then update the iptables, to drop the Ip address going forward.
 
 ## addIPtoIpTables.sh 
+https://github.com/Skorekaj/SSH-password-Authentication-24-hrs/blob/main/addIPtoIpTables.sh

@@ -2,9 +2,13 @@
 ![](https://github.com/Skorekaj/SSH-Threat-Vector-and-Counter-Measure_Bash_Scipt/blob/main/Screenshot%202024-06-25%20at%2008.36.27.png?raw=true)
 I wanted to understand the threat frequency for ssh and what to expect if you had to open it up with password authentication. What kind of hammering could you expect on the back of my previous project about leaving a web server port 80 open on the internet for 2 years: (https://github.com/Skorekaj/Project-IP_Location_WebApp_Php_MySQL_HTML/wiki) 
 
-So I setup a Linux machine with all defaults and opened port 22 on my IGW and forwarded that to my newly setup linux system.
+So I setup a Linux machine with all defaults and opened port 22 on my IGW and forwarded that to my newly setup linux system. Some things have changed since I made this script and some changes have to be made for it to work but below is a demo of how it works.
 
-## Port 22 opened 10.39 29th March 2024...
+### Demo Video: 
+https://youtu.be/cBMevRiag8w
+
+## Further Details:
+Port 22 opened 10.39 29th March 2024...
 First unauthorised logon attempt: 10:59 as root.<br>
 Leave port 22 open for 24 hrs...
 Port 22 closed 10:39 30th March 2024.

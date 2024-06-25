@@ -1,6 +1,6 @@
-Welcome to the SSH-password-Authentication-24-hrs wiki!
-
-I wanted to understand the threat vector for ssh and what to expect if you had to open it up with password authentication. What kind of hammering could you expect on the back of my previous project about leaving a web server port 80 open on the internet for 2 years: (https://github.com/Skorekaj/Project-IP_Location_WebApp_Php_MySQL_HTML/wiki) 
+### Welcome to this project that attempts to reduce the threat vector of opening SSH and password authentication wiki!
+![](https://github.com/Skorekaj/SSH-Threat-Vector-and-Counter-Measure_Bash_Scipt/blob/main/Screenshot%202024-06-25%20at%2008.27.10.png?raw=true)
+I wanted to understand the threat frequency for ssh and what to expect if you had to open it up with password authentication. What kind of hammering could you expect on the back of my previous project about leaving a web server port 80 open on the internet for 2 years: (https://github.com/Skorekaj/Project-IP_Location_WebApp_Php_MySQL_HTML/wiki) 
 
 So I setup a Linux machine with all defaults and opened port 22 on my IGW and forwarded that to my newly setup linux system.
 
